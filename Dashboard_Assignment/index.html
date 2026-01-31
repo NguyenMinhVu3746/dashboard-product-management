@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Dashboard - API Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Dashboard Quản Lý Sản Phẩm</h2>
+        
+        <div class="toolbar">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm theo tên sản phẩm...">
+            
+            <div class="page-settings">
+                <span>Hiển thị: </span>
+                <select id="pageSize">
+                    <option value="5">5</option>
+                    <option value="10" selected>10</option>
+                    <option value="20">20</option>
+                </select>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th onclick="sortData('id')">ID ↕</th>
+                    <th>Hình ảnh (Tất cả)</th>
+                    <th onclick="sortData('title')">Tên sản phẩm ↕</th>
+                    <th onclick="sortData('price')">Giá ($) ↕</th>
+                    <th>Mô tả</th>
+                </tr>
+            </thead>
+            <tbody id="productBody">
+                </tbody>
+        </table>
+
+        <div id="pagination" class="pagination"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
